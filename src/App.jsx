@@ -5,7 +5,7 @@ import ProductListing from './pages/ProductListing'
 import Contact from './pages/Contact'
 import ProductDetails from './pages/ProductDetails'
 import Cart from './pages/Cart'
-import Error from './error'
+import Error from './Error'
 
 export default function App() {
   return (
